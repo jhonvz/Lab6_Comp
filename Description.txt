@@ -1,0 +1,14 @@
+Crear una clase ".java" que implemente las funciones de PRIMERO y SIGUIENTE vistas en clase.
+
+Únicamente deberá de subir un único archivo extensión .java.
+
+La clase debe llamarse "Lab06_FollowFirst" y el constructor debe de recibir como parámetro Map<String, List<String>> la collección de <NoTerminal><Producciones>.
+
+La clase debe de tener 2 métodos públicos de la siguiente forma:
+
+CalcularPRIMERO(<<String del símbolo terminal/no terminal>>)
+Ejemplo CalcularPRIMERO("S");
+CalcularSIGUIENTE(<<String del símbolo terminal/no terminal>>)
+Ejemplo CalcularSIGUIENTE("S");
+Para ambos métodos debe de devolver un valor de tipo Set<String> (https://www.geeksforgeeks.org/set-in-java/).
+
